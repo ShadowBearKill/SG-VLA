@@ -1,0 +1,79 @@
+[
+  {
+    "model": "SG-VLA (Ours)",
+    "embodied_pretrain": false,
+    "libero_avg": 97.35,
+    "libero_plus_overall": 86.09,
+    "is_ours": true
+  },
+  {
+    "model": "\u03c00.5",
+    "embodied_pretrain": true,
+    "libero_avg": 96.9,
+    "libero_plus_overall": 85.7,
+    "is_ours": false
+  },
+  {
+    "model": "Cosmos-Policy",
+    "embodied_pretrain": false,
+    "libero_avg": 98.5,
+    "libero_plus_overall": 82.2,
+    "is_ours": false
+  },
+  {
+    "model": "Copper-Policy",
+    "embodied_pretrain": false,
+    "libero_avg": 97.25,
+    "libero_plus_overall": 80.85,
+    "is_ours": false
+  },
+  {
+    "model": "ABot-M0",
+    "embodied_pretrain": true,
+    "libero_avg": 98.6,
+    "libero_plus_overall": 80.5,
+    "is_ours": false
+  },
+  {
+    "model": "Faster-WAM",
+    "embodied_pretrain": false,
+    "libero_avg": 98.3,
+    "libero_plus_overall": 78.3,
+    "is_ours": false
+  },
+  {
+    "model": "VLA-JEPA",
+    "embodied_pretrain": true,
+    "libero_avg": 97.2,
+    "libero_plus_overall": 77.9,
+    "is_ours": false
+  },
+  {
+    "model": "OpenVLA-OFT",
+    "embodied_pretrain": true,
+    "libero_avg": 97.1,
+    "libero_plus_overall": 71.4,
+    "is_ours": false
+  },
+  {
+    "model": "X-VLA",
+    "embodied_pretrain": true,
+    "libero_avg": 98.1,
+    "libero_plus_overall": 71.4,
+    "is_ours": false
+  },
+  {
+    "model": "\u03c00",
+    "embodied_pretrain": true,
+    "libero_avg": 94.2,
+    "libero_plus_overall": 53.6,
+    "is_ours": false
+  },
+  {
+    "model": "Fast-WAM",
+    "embodied_pretrain": false,
+    "libero_avg": 97.6,
+    "libero_plus_overall": 51.5,
+    "is_ours": false
+  }
+]

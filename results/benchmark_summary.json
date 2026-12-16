@@ -1,0 +1,1910 @@
+{
+  "sg_vla_25k": {
+    "label": "SG-VLA (Ours, 25K Best OOD)",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1727,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.8609172482552343,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 435,
+          "success_rate": 0.90625
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 470,
+          "success_rate": 0.9325396825396826
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 419,
+          "success_rate": 0.8088803088803089
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 403,
+          "success_rate": 0.7996031746031746
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 202,
+          "success_rate": 0.9351851851851852
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 270,
+          "success_rate": 0.8681672025723473
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 262,
+          "success_rate": 0.8213166144200627
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 230,
+          "success_rate": 0.749185667752443
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 289,
+          "success_rate": 0.903125
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 247,
+          "success_rate": 0.8098360655737705
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 227,
+          "success_rate": 0.9956140350877193
+        }
+      },
+      "seven_perturbation_macro_average": 0.8689185386559325,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 24,
+          "success_rate": 1.0
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 308,
+          "success_rate": 0.9418960244648318
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 414,
+          "success_rate": 0.9366515837104072
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 371,
+          "success_rate": 0.8875598086124402
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 328,
+          "success_rate": 0.8654353562005277
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 282,
+          "success_rate": 0.6778846153846154
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": null
+  },
+  "sg_vla_30k": {
+    "label": "SG-VLA (Ours, 30K)",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1712,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.8534396809571286,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 433,
+          "success_rate": 0.9020833333333333
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 468,
+          "success_rate": 0.9285714285714286
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 412,
+          "success_rate": 0.7953667953667953
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 399,
+          "success_rate": 0.7916666666666666
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 200,
+          "success_rate": 0.9259259259259259
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 270,
+          "success_rate": 0.8681672025723473
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 257,
+          "success_rate": 0.8056426332288401
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 224,
+          "success_rate": 0.7296416938110749
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 291,
+          "success_rate": 0.909375
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 246,
+          "success_rate": 0.8065573770491803
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 224,
+          "success_rate": 0.9824561403508771
+        }
+      },
+      "seven_perturbation_macro_average": 0.8611094247054637,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 24,
+          "success_rate": 1.0
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 299,
+          "success_rate": 0.9143730886850153
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 411,
+          "success_rate": 0.9298642533936652
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 374,
+          "success_rate": 0.8947368421052632
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 326,
+          "success_rate": 0.8601583113456465
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 278,
+          "success_rate": 0.6682692307692307
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": {
+      "backend": "libero",
+      "episodes_per_task": 50,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1947,
+      "total_episodes": 2000,
+      "overall_success_rate": 0.9735,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 496,
+          "success_rate": 0.992
+        },
+        "libero_object": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 498,
+          "success_rate": 0.996
+        },
+        "libero_goal": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 486,
+          "success_rate": 0.972
+        },
+        "libero_10": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 467,
+          "success_rate": 0.934
+        }
+      }
+    }
+  },
+  "sg_vla_20k": {
+    "label": "SG-VLA (Ours, 20K)",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1688,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.8414755732801595,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 432,
+          "success_rate": 0.9
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 473,
+          "success_rate": 0.9384920634920635
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 406,
+          "success_rate": 0.7837837837837838
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 377,
+          "success_rate": 0.748015873015873
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 196,
+          "success_rate": 0.9074074074074074
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 268,
+          "success_rate": 0.8617363344051447
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 252,
+          "success_rate": 0.7899686520376176
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 222,
+          "success_rate": 0.7231270358306189
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 282,
+          "success_rate": 0.88125
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 245,
+          "success_rate": 0.8032786885245902
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 223,
+          "success_rate": 0.9780701754385965
+        }
+      },
+      "seven_perturbation_macro_average": 0.8492626133777107,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 24,
+          "success_rate": 1.0
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 306,
+          "success_rate": 0.9357798165137615
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 410,
+          "success_rate": 0.9276018099547512
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 366,
+          "success_rate": 0.8755980861244019
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 313,
+          "success_rate": 0.8258575197889182
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 269,
+          "success_rate": 0.6466346153846154
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": null
+  },
+  "copper_official": {
+    "label": "Copper-Policy Official",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1635,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.8150548354935194,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 431,
+          "success_rate": 0.8979166666666667
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 437,
+          "success_rate": 0.8670634920634921
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 385,
+          "success_rate": 0.7432432432432432
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 382,
+          "success_rate": 0.7579365079365079
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 176,
+          "success_rate": 0.8148148148148148
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 232,
+          "success_rate": 0.7459807073954984
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 254,
+          "success_rate": 0.7962382445141066
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 208,
+          "success_rate": 0.6775244299674267
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 310,
+          "success_rate": 0.96875
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 236,
+          "success_rate": 0.7737704918032787
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 219,
+          "success_rate": 0.9605263157894737
+        }
+      },
+      "seven_perturbation_macro_average": 0.8196578577549427,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 21,
+          "success_rate": 0.875
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 297,
+          "success_rate": 0.908256880733945
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 405,
+          "success_rate": 0.916289592760181
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 362,
+          "success_rate": 0.8660287081339713
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 307,
+          "success_rate": 0.8100263852242744
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 243,
+          "success_rate": 0.5841346153846154
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": {
+      "backend": "libero",
+      "episodes_per_task": 50,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1925,
+      "total_episodes": 2000,
+      "overall_success_rate": 0.9625,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 486,
+          "success_rate": 0.972
+        },
+        "libero_object": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 494,
+          "success_rate": 0.988
+        },
+        "libero_goal": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 474,
+          "success_rate": 0.948
+        },
+        "libero_10": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 471,
+          "success_rate": 0.942
+        }
+      }
+    }
+  },
+  "copper_reproduced_30k": {
+    "label": "Copper-Policy Reproduced (30K)",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1594,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.7946161515453639,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 398,
+          "success_rate": 0.8291666666666667
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 431,
+          "success_rate": 0.8551587301587301
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 395,
+          "success_rate": 0.7625482625482626
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 370,
+          "success_rate": 0.7341269841269841
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 180,
+          "success_rate": 0.8333333333333334
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 211,
+          "success_rate": 0.6784565916398714
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 252,
+          "success_rate": 0.7899686520376176
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 200,
+          "success_rate": 0.6514657980456026
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 293,
+          "success_rate": 0.915625
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 234,
+          "success_rate": 0.7672131147540984
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 224,
+          "success_rate": 0.9824561403508771
+        }
+      },
+      "seven_perturbation_macro_average": 0.8026455185944857,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 23,
+          "success_rate": 0.9583333333333334
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 284,
+          "success_rate": 0.8685015290519877
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 401,
+          "success_rate": 0.9072398190045249
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 357,
+          "success_rate": 0.854066985645933
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 297,
+          "success_rate": 0.783641160949868
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 232,
+          "success_rate": 0.5576923076923077
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": {
+      "backend": "libero",
+      "episodes_per_task": 50,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1921,
+      "total_episodes": 2000,
+      "overall_success_rate": 0.9605,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 488,
+          "success_rate": 0.976
+        },
+        "libero_object": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 498,
+          "success_rate": 0.996
+        },
+        "libero_goal": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 479,
+          "success_rate": 0.958
+        },
+        "libero_10": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 456,
+          "success_rate": 0.912
+        }
+      }
+    }
+  },
+  "ablation_no_decoupling_30k": {
+    "label": "w/o Semantic-Geometric Decoupling (Cross-Attn v1, 30K)",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1651,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.8230309072781655,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 415,
+          "success_rate": 0.8645833333333334
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 463,
+          "success_rate": 0.9186507936507936
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 381,
+          "success_rate": 0.7355212355212355
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 392,
+          "success_rate": 0.7777777777777778
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 207,
+          "success_rate": 0.9583333333333334
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 239,
+          "success_rate": 0.7684887459807074
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 245,
+          "success_rate": 0.768025078369906
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 219,
+          "success_rate": 0.7133550488599348
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 283,
+          "success_rate": 0.884375
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 237,
+          "success_rate": 0.7770491803278688
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 221,
+          "success_rate": 0.9692982456140351
+        }
+      },
+      "seven_perturbation_macro_average": 0.8341320903551123,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 22,
+          "success_rate": 0.9166666666666666
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 296,
+          "success_rate": 0.9051987767584098
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 394,
+          "success_rate": 0.8914027149321267
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 368,
+          "success_rate": 0.8803827751196173
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 304,
+          "success_rate": 0.8021108179419525
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 267,
+          "success_rate": 0.6418269230769231
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": {
+      "backend": "libero",
+      "episodes_per_task": 50,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1941,
+      "total_episodes": 2000,
+      "overall_success_rate": 0.9705,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 486,
+          "success_rate": 0.972
+        },
+        "libero_object": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 498,
+          "success_rate": 0.996
+        },
+        "libero_goal": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 478,
+          "success_rate": 0.956
+        },
+        "libero_10": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 479,
+          "success_rate": 0.958
+        }
+      }
+    }
+  },
+  "ablation_no_wan22_25k": {
+    "label": "w/o Wan2.2-TI2V-5B Init (25K)",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1617,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.8060817547357926,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 415,
+          "success_rate": 0.8645833333333334
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 448,
+          "success_rate": 0.8888888888888888
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 393,
+          "success_rate": 0.7586872586872587
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 361,
+          "success_rate": 0.7162698412698413
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 190,
+          "success_rate": 0.8796296296296297
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 241,
+          "success_rate": 0.77491961414791
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 255,
+          "success_rate": 0.799373040752351
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 203,
+          "success_rate": 0.6612377850162866
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 278,
+          "success_rate": 0.86875
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 231,
+          "success_rate": 0.7573770491803279
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 219,
+          "success_rate": 0.9605263157894737
+        }
+      },
+      "seven_perturbation_macro_average": 0.8145447763594255,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 22,
+          "success_rate": 0.9166666666666666
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 287,
+          "success_rate": 0.8776758409785933
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 394,
+          "success_rate": 0.8914027149321267
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 352,
+          "success_rate": 0.8421052631578947
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 303,
+          "success_rate": 0.7994722955145118
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 259,
+          "success_rate": 0.6225961538461539
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": {
+      "backend": "libero",
+      "episodes_per_task": 50,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1906,
+      "total_episodes": 2000,
+      "overall_success_rate": 0.953,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 478,
+          "success_rate": 0.956
+        },
+        "libero_object": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 498,
+          "success_rate": 0.996
+        },
+        "libero_goal": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 477,
+          "success_rate": 0.954
+        },
+        "libero_10": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 453,
+          "success_rate": 0.906
+        }
+      }
+    }
+  },
+  "ablation_no_wan22_30k": {
+    "label": "w/o Wan2.2-TI2V-5B Init (30K)",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1607,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.8010967098703888,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 408,
+          "success_rate": 0.85
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 454,
+          "success_rate": 0.9007936507936508
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 391,
+          "success_rate": 0.7548262548262549
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 354,
+          "success_rate": 0.7023809523809523
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 187,
+          "success_rate": 0.8657407407407407
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 240,
+          "success_rate": 0.7717041800643086
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 255,
+          "success_rate": 0.799373040752351
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 194,
+          "success_rate": 0.6319218241042345
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 273,
+          "success_rate": 0.853125
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 236,
+          "success_rate": 0.7737704918032787
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 222,
+          "success_rate": 0.9736842105263158
+        }
+      },
+      "seven_perturbation_macro_average": 0.809902783998747,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 23,
+          "success_rate": 0.9583333333333334
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 284,
+          "success_rate": 0.8685015290519877
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 393,
+          "success_rate": 0.8891402714932126
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 359,
+          "success_rate": 0.8588516746411483
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 295,
+          "success_rate": 0.7783641160949868
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 253,
+          "success_rate": 0.6081730769230769
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": {
+      "backend": "libero",
+      "episodes_per_task": 50,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1925,
+      "total_episodes": 2000,
+      "overall_success_rate": 0.9625,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 483,
+          "success_rate": 0.966
+        },
+        "libero_object": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 498,
+          "success_rate": 0.996
+        },
+        "libero_goal": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 479,
+          "success_rate": 0.958
+        },
+        "libero_10": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 465,
+          "success_rate": 0.93
+        }
+      }
+    }
+  },
+  "ablation_heavy_reg_30k": {
+    "label": "SG-VLA + Heavy Regularization (30K)",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1616,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.8055832502492523,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 418,
+          "success_rate": 0.8708333333333333
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 441,
+          "success_rate": 0.875
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 390,
+          "success_rate": 0.752895752895753
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 367,
+          "success_rate": 0.7281746031746031
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 197,
+          "success_rate": 0.9120370370370371
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 242,
+          "success_rate": 0.7781350482315113
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 213,
+          "success_rate": 0.6677115987460815
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 232,
+          "success_rate": 0.755700325732899
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 273,
+          "success_rate": 0.853125
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 238,
+          "success_rate": 0.780327868852459
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 221,
+          "success_rate": 0.9692982456140351
+        }
+      },
+      "seven_perturbation_macro_average": 0.8166193034591461,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 23,
+          "success_rate": 0.9583333333333334
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 291,
+          "success_rate": 0.8899082568807339
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 390,
+          "success_rate": 0.8823529411764706
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 363,
+          "success_rate": 0.868421052631579
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 305,
+          "success_rate": 0.8047493403693932
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 244,
+          "success_rate": 0.5865384615384616
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": {
+      "backend": "libero",
+      "episodes_per_task": 50,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1936,
+      "total_episodes": 2000,
+      "overall_success_rate": 0.968,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 491,
+          "success_rate": 0.982
+        },
+        "libero_object": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 495,
+          "success_rate": 0.99
+        },
+        "libero_goal": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 482,
+          "success_rate": 0.964
+        },
+        "libero_10": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 468,
+          "success_rate": 0.936
+        }
+      }
+    }
+  },
+  "ablation_no_decoupling_heavy_reg_30k": {
+    "label": "Cross-Attn v1 + Heavy Reg (30K)",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1569,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.7821535393818544,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 413,
+          "success_rate": 0.8604166666666667
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 412,
+          "success_rate": 0.8174603174603174
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 382,
+          "success_rate": 0.7374517374517374
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 362,
+          "success_rate": 0.7182539682539683
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 192,
+          "success_rate": 0.8888888888888888
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 230,
+          "success_rate": 0.7395498392282959
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 198,
+          "success_rate": 0.6206896551724138
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 221,
+          "success_rate": 0.7198697068403909
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 279,
+          "success_rate": 0.871875
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 227,
+          "success_rate": 0.7442622950819672
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 222,
+          "success_rate": 0.9736842105263158
+        }
+      },
+      "seven_perturbation_macro_average": 0.7941170851054674,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 24,
+          "success_rate": 1.0
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 288,
+          "success_rate": 0.8807339449541285
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 395,
+          "success_rate": 0.8936651583710408
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 347,
+          "success_rate": 0.8301435406698564
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 294,
+          "success_rate": 0.7757255936675461
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 221,
+          "success_rate": 0.53125
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": {
+      "backend": "libero",
+      "episodes_per_task": 50,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1902,
+      "total_episodes": 2000,
+      "overall_success_rate": 0.951,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 484,
+          "success_rate": 0.968
+        },
+        "libero_object": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 496,
+          "success_rate": 0.992
+        },
+        "libero_goal": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 474,
+          "success_rate": 0.948
+        },
+        "libero_10": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 448,
+          "success_rate": 0.896
+        }
+      }
+    }
+  },
+  "ablation_sparse_mot_30k": {
+    "label": "Qwen3.5 SparseMoT (30K)",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1557,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.7761714855433699,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 388,
+          "success_rate": 0.8083333333333333
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 442,
+          "success_rate": 0.876984126984127
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 360,
+          "success_rate": 0.694980694980695
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 367,
+          "success_rate": 0.7281746031746031
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 190,
+          "success_rate": 0.8796296296296297
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 208,
+          "success_rate": 0.6688102893890675
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 208,
+          "success_rate": 0.6520376175548589
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 230,
+          "success_rate": 0.749185667752443
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 277,
+          "success_rate": 0.865625
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 222,
+          "success_rate": 0.7278688524590164
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 222,
+          "success_rate": 0.9736842105263158
+        }
+      },
+      "seven_perturbation_macro_average": 0.7881201810444759,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 23,
+          "success_rate": 0.9583333333333334
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 285,
+          "success_rate": 0.8715596330275229
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 390,
+          "success_rate": 0.8823529411764706
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 339,
+          "success_rate": 0.8110047846889952
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 290,
+          "success_rate": 0.7651715039577837
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 230,
+          "success_rate": 0.5528846153846154
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": null
+  },
+  "ablation_pure_vla_1b_30k": {
+    "label": "Pure VLA (Qwen3.5-0.8B, no Dual Vision, 30K)",
+    "libero_plus": {
+      "backend": "libero-plus",
+      "episodes_per_task": 1,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1577,
+      "total_episodes": 2006,
+      "overall_success_rate": 0.7861415752741775,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 480,
+          "episodes": 480,
+          "successes": 422,
+          "success_rate": 0.8791666666666667
+        },
+        "libero_object": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 399,
+          "success_rate": 0.7916666666666666
+        },
+        "libero_goal": {
+          "tasks": 518,
+          "episodes": 518,
+          "successes": 387,
+          "success_rate": 0.747104247104247
+        },
+        "libero_10": {
+          "tasks": 504,
+          "episodes": 504,
+          "successes": 369,
+          "success_rate": 0.7321428571428571
+        }
+      },
+      "sample_size": 2006,
+      "sample_seed": 0,
+      "categories": {
+        "Background Textures": {
+          "tasks": 216,
+          "episodes": 216,
+          "successes": 199,
+          "success_rate": 0.9212962962962963
+        },
+        "Robot Initial States": {
+          "tasks": 311,
+          "episodes": 311,
+          "successes": 203,
+          "success_rate": 0.6527331189710611
+        },
+        "Camera Viewpoints": {
+          "tasks": 319,
+          "episodes": 319,
+          "successes": 196,
+          "success_rate": 0.6144200626959248
+        },
+        "Language Instructions": {
+          "tasks": 307,
+          "episodes": 307,
+          "successes": 239,
+          "success_rate": 0.7785016286644951
+        },
+        "Sensor Noise": {
+          "tasks": 320,
+          "episodes": 320,
+          "successes": 277,
+          "success_rate": 0.865625
+        },
+        "Objects Layout": {
+          "tasks": 305,
+          "episodes": 305,
+          "successes": 236,
+          "success_rate": 0.7737704918032787
+        },
+        "Light Conditions": {
+          "tasks": 228,
+          "episodes": 228,
+          "successes": 227,
+          "success_rate": 0.9956140350877193
+        }
+      },
+      "seven_perturbation_macro_average": 0.8002800905026822,
+      "difficulty_levels": {
+        "-1": {
+          "tasks": 24,
+          "episodes": 24,
+          "successes": 24,
+          "success_rate": 1.0
+        },
+        "1": {
+          "tasks": 327,
+          "episodes": 327,
+          "successes": 297,
+          "success_rate": 0.908256880733945
+        },
+        "2": {
+          "tasks": 442,
+          "episodes": 442,
+          "successes": 403,
+          "success_rate": 0.9117647058823529
+        },
+        "3": {
+          "tasks": 418,
+          "episodes": 418,
+          "successes": 352,
+          "success_rate": 0.8421052631578947
+        },
+        "4": {
+          "tasks": 379,
+          "episodes": 379,
+          "successes": 288,
+          "success_rate": 0.7598944591029023
+        },
+        "5": {
+          "tasks": 416,
+          "episodes": 416,
+          "successes": 213,
+          "success_rate": 0.5120192307692307
+        }
+      },
+      "sample_distribution": {
+        "method": "4d_controlled_hierarchical_largest_remainder",
+        "population_total": 10030,
+        "sample_total": 2006,
+        "sample_seed": 0
+      }
+    },
+    "libero": {
+      "backend": "libero",
+      "episodes_per_task": 50,
+      "seed": 7,
+      "replan_steps": 10,
+      "num_inference_steps": 10,
+      "all_tasks_completed": true,
+      "total_successes": 1909,
+      "total_episodes": 2000,
+      "overall_success_rate": 0.9545,
+      "suites": {
+        "libero_spatial": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 479,
+          "success_rate": 0.958
+        },
+        "libero_object": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 496,
+          "success_rate": 0.992
+        },
+        "libero_goal": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 482,
+          "success_rate": 0.964
+        },
+        "libero_10": {
+          "tasks": 10,
+          "episodes": 500,
+          "successes": 452,
+          "success_rate": 0.904
+        }
+      }
+    }
+  }
+}

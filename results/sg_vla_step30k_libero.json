@@ -1,0 +1,37 @@
+{
+  "backend": "libero",
+  "episodes_per_task": 50,
+  "seed": 7,
+  "replan_steps": 10,
+  "num_inference_steps": 10,
+  "all_tasks_completed": true,
+  "total_successes": 1947,
+  "total_episodes": 2000,
+  "overall_success_rate": 0.9735,
+  "suites": {
+    "libero_spatial": {
+      "tasks": 10,
+      "episodes": 500,
+      "successes": 496,
+      "success_rate": 0.992
+    },
+    "libero_object": {
+      "tasks": 10,
+      "episodes": 500,
+      "successes": 498,
+      "success_rate": 0.996
+    },
+    "libero_goal": {
+      "tasks": 10,
+      "episodes": 500,
+      "successes": 486,
+      "success_rate": 0.972
+    },
+    "libero_10": {
+      "tasks": 10,
+      "episodes": 500,
+      "successes": 467,
+      "success_rate": 0.934
+    }
+  }
+}

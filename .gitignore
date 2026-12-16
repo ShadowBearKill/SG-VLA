@@ -1,0 +1,39 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Large data, pretrained weights, checkpoints, and runtime outputs (repo-root only)
+/pretrained_weights/
+/data/
+/datasets/
+/checkpoints/
+/train_out/
+/outputs/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.mdb
+*.mp4
+*.log
+
+# Cloned third-party simulator repositories
+third_party/LIBERO/
+third_party/LIBERO-plus/
+third_party/.libero_config/
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/
